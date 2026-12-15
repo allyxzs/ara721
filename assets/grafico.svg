@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#22392e"/>
+<rect x="14" y="14" width="792" height="432" fill="none" stroke="#8a5a33" stroke-width="10"/>
+<text x="48" y="62" font-family="cursive" font-size="30" fill="#f4f1e4">Quadro de regras — violações por regra</text>
+<text x="48" y="92" font-family="monospace" font-size="16" fill="#cfd8c9">total 6 · nota 73/100 · 10 linhas conferidas</text>
+<text x="48" y="148" font-family="monospace" font-size="15" fill="#f4f1e4">proibido</text>
+<rect x="300" y="130" width="430" height="24" fill="#f2d16b"/>
+<text x="738" y="148" font-family="monospace" font-size="15" fill="#f4f1e4">3</text>
+<text x="48" y="190" font-family="monospace" font-size="15" fill="#f4f1e4">linha_longa</text>
+<rect x="300" y="172" width="143" height="24" fill="#f2d16b"/>
+<text x="451" y="190" font-family="monospace" font-size="15" fill="#f4f1e4">1</text>
+<text x="48" y="232" font-family="monospace" font-size="15" fill="#f4f1e4">nome_classe</text>
+<rect x="300" y="214" width="143" height="24" fill="#f2d16b"/>
+<text x="451" y="232" font-family="monospace" font-size="15" fill="#f4f1e4">1</text>
+<text x="48" y="274" font-family="monospace" font-size="15" fill="#f4f1e4">nome_funcao</text>
+<rect x="300" y="256" width="143" height="24" fill="#f2d16b"/>
+<text x="451" y="274" font-family="monospace" font-size="15" fill="#f4f1e4">1</text>
+</svg>
