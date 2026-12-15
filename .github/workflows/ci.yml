@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: chmod +x bin/ara721
+      - run: python3 -m unittest discover -s tests -v
+      - run: ./bin/ara721 demo
+      - run: ./bin/ara721 grafico /tmp/grafico.svg && diff assets/grafico.svg /tmp/grafico.svg
